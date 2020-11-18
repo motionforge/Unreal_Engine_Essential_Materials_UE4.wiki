@@ -41,4 +41,4 @@ https://3dtextures.me/
 
 Screen Shots:
 
-![Screen Shot 1](https://www.dropbox.com/s/mjuzwpk49v0fjde/Materials%201.jpg?dl=0)
+![ss](https://drive.google.com/file/d/1qr33ovvHwnb3f386OckBhTQQGxMPUIVV/view?usp=sharing)
