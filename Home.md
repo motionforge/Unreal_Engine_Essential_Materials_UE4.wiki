@@ -1,14 +1,15 @@
 # Welcome to the Unreal_Essential_Materials wiki!
 
-This Unreal Project contains a selection of Materials and Material Functions that can be used for most if not all surfaces for games, VR, VFX etc...
+This Unreal Project contains a selection of Materials and Material Functions that can be used for most if not all surfaces. These materials can be used for games, VR, VFX etc...
 
-I have been building this collection as I go along making and creating new materials,
+I have been building this collection as I go along making and creating new materials, and I have no decide to share these to all those who use Unreal Engine. My aim for this material set is not to create specific material types, such as sandstone or flint, but to create base templates that can be used to create any specific materials (although what defines these can be a grey line at times!).
 
-Please do contribute if you can see where improvements or new additions can be made. But please note the contribution guidelines. Mainly keep file sizes as low as possible and use only creative commons assets.
+Please do contribute if you can see where improvements or new additions can be made. But please note the contribution guidelines. Mainly keep file sizes as low as possible, use only creative commons assets if necessary and stick to master material templates.
 
 It comes with a set of textures that are all in creative commons and downloaded from:
 
 https://publicdomaintextures.com/elementor-112/
+
 https://3dtextures.me/
 
 **List of Materials:**
@@ -36,3 +37,4 @@ https://3dtextures.me/
 * Vertex Painted Material.
 * Material Functions Example.
 * Masked and two sided foliage material. 
+* Wheat Field with noise texture to create a wind effect.
