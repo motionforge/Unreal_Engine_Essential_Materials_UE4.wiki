@@ -41,4 +41,4 @@ https://3dtextures.me/
 
 Screen Shots:
 
-![ss](https://drive.google.com/file/d/1qr33ovvHwnb3f386OckBhTQQGxMPUIVV/view?usp=sharing)
+
