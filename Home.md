@@ -21,10 +21,11 @@ https://3dtextures.me/
 * Displacement - Displaces the mesh. 
 * Opacity - Parts of the material are transparent or hidden.
 * Cloth.
+* Emissive
 * Metallic.
 * Glass
 * Frosted Glass.
-* Distored Glass.
+* Distorted Glass.
 * Water
 * Slimy Water.
 * Carbon Fibre.
