@@ -2,6 +2,15 @@
 
 This Unreal Project contains a selection of Materials and Material Functions that can be used for most if not all surfaces for games, VR, VFX etc...
 
+I have been building this collection as I go along making and creating new materials,
+
+Please do contribute if you can see where improvements or new additions can be made. But please note the contribution guidelines. Mainly keep file sizes as low as possible and use only creative commons assets.
+
+It comes with a set of textures that are all in creative commons and downloaded from:
+
+https://publicdomaintextures.com/elementor-112/
+https://3dtextures.me/
+
 **List of Materials:**
 
 * Simple - Colour/Color Base.
