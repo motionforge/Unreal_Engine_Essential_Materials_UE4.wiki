@@ -1,4 +1,4 @@
-# Welcome to the Unreal_Essential_Materials wiki!
+# Welcome to the Unreal Engine Essential Materials wiki!
 
 This Unreal Project contains a selection of Materials and Material Functions that can be used for most if not all surfaces.
 
