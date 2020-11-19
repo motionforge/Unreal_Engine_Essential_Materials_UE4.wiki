@@ -16,5 +16,7 @@ https://3dtextures.me/
 
 4. Please keep any new files to as small a size as possible. Textures should be 1k or 2k (or max 4k) and compressed as jpegs. Also please keep any new meshes to under 5mb or less.
 
+5. Please also note in the comments what changes you have made.
+
 Message me if you've any questions. 
 Thanks.
